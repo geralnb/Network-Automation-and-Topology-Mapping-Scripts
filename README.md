@@ -64,3 +64,6 @@ After the script finishes, the following files will be generated:
 - **`network_topology_filtered.xml`**: An XML file that can be imported into Draw.io (app.diagrams.net) via the `File > Open from` or `File > Import from` menu. It allows for visual confirmation of the network topology.
 - **`netmiko_debug.log`**: A file where detailed logs from the script's execution process are recorded. Useful for troubleshooting.
 - **`netmiko_session.log`**: A file where SSH session-related logs from the Netmiko library are recorded.
+
+## How to use 
+https://youtu.be/G4-qzZI0d5M
